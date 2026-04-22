@@ -1,0 +1,13 @@
+{
+  "name": "simple-web-scraper",
+  "version": "1.0.0",
+  "description": "Simple configurable web scraper that outputs JSON",
+  "main": "scrape.js",
+  "scripts": {
+    "scrape": "node scrape.js"
+  },
+  "dependencies": {
+    "axios": "^1.8.2",
+    "cheerio": "^1.0.0"
+  }
+}

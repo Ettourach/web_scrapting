@@ -1,0 +1,13 @@
+{
+  "url": "https://ilyasehub.b12sites.com",
+  "output": "ilyasehub-links.json",
+  "selectors": {
+    "items": "a[href]",
+    "fields": {
+      "text": "$self",
+      "href": {
+        "attr": "href"
+      }
+    }
+  }
+}
